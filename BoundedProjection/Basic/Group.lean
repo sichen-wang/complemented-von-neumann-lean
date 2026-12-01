@@ -1,7 +1,5 @@
-module
-
-public import BoundedProjection.Basic.Defs
-public import Mathlib.Analysis.InnerProductSpace.l2Space
+import BoundedProjection.Basic.Defs
+import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Regular representations and amenability
@@ -11,8 +9,6 @@ left translation on `ℓ∞(G)` and amenability.
 -/
 
 open scoped ENNReal ComplexOrder
-
-public section
 
 namespace BoundedProjection
 
@@ -150,7 +146,6 @@ theorem norm_leftTranslate (g : G) (f : lp (fun _ : G => ℂ) ∞) :
       lp.norm_apply_le_norm ENNReal.top_ne_zero (leftTranslate G g f) (g * h)
 
 /-- G is amenable: ℓ∞(G) has a left-invariant mean. -/
-@[expose]
 def IsAmenableGroup : Prop :=
   ∃ m : lp (fun _ : G => ℂ) ∞ →L[ℂ] ℂ, m 1 = 1 ∧ (∀ f, (∀ g, 0 ≤ f g) → 0 ≤ m f) ∧
     ∀ g f, m (leftTranslate G g f) = m f

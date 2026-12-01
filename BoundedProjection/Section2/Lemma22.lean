@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection.Basic.Cluster
+import BoundedProjection.Basic.Cluster
 
 import Mathlib.Analysis.Normed.Group.Tannery
 
@@ -15,8 +13,6 @@ open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
 
 set_option linter.style.haveILetI false
-
-@[expose] public section
 
 namespace BoundedProjection
 

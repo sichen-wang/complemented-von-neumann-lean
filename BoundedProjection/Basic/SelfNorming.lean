@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection.Axioms
+import BoundedProjection.Basic.Group
 
 /-!
 # Row and column norms
@@ -12,8 +10,6 @@ estimate for compressions by rows and columns.
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
   InnerProductSpace WithCStarModule
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

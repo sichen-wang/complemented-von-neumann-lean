@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection.Axioms
+import BoundedProjection.Literature.NormalPart
 
 /-!
 # Normal parts
@@ -10,8 +8,6 @@ The normal part `ψ ↦ ψ_n` of functionals on `M` and the identities (3.1).
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

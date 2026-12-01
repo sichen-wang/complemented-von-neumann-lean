@@ -1,7 +1,7 @@
-module
-
-public import BoundedProjection.Section3.Lemma31
-public import BoundedProjection.Basic.SelfNorming
+import BoundedProjection.Section3.Lemma31
+import BoundedProjection.Basic.SelfNorming
+import BoundedProjection.Literature.Liouville
+import BoundedProjection.Literature.Traces
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
@@ -13,8 +13,6 @@ projection.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

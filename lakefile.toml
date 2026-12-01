@@ -1,7 +1,15 @@
 name = "BoundedProjection"
 defaultTargets = ["BoundedProjection"]
 
-[leanOptions]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "BoundedProjection"
+
+[lean_lib.leanOptions]
 pp.unicode.fun = true
 relaxedAutoImplicit = false
 autoImplicit = false
@@ -14,10 +22,10 @@ weak.linter.unnecessarySimpa = false
 weak.linter.deprecated = false
 weak.linter.style.haveILetI = false
 
-[[require]]
-name = "mathlib"
-scope = "leanprover-community"
-rev = "v4.35.0"
-
 [[lean_lib]]
-name = "BoundedProjection"
+name = "OAI"
+srcDir = "third_party/openai-math"
+globs = ["OAI.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false

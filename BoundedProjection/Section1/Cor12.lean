@@ -1,6 +1,5 @@
-module
-
-public import BoundedProjection.Section4.Theorem11
+import BoundedProjection.Section4.Theorem11
+import BoundedProjection.Literature.Concrete
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 /-!
@@ -12,8 +11,6 @@ and its projection constant is `1` if `M` is injective and `∞` otherwise.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

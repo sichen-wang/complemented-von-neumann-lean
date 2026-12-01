@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection.Axioms
+import BoundedProjection.Basic.Group
 
 /-!
 # Reduction to the unital case
@@ -11,8 +9,6 @@ implies the general case.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

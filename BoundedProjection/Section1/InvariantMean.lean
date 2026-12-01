@@ -1,7 +1,5 @@
-module
-
-public import BoundedProjection.Axioms
-public import BoundedProjection.Basic.Group
+import BoundedProjection.Literature.Concrete
+import BoundedProjection.Basic.Group
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 
 /-!
@@ -13,8 +11,6 @@ onto `L(G)`, and the projection onto `L(G)` obtained from an invariant mean.
 
 open scoped ENNReal CStarAlgebra ComplexOrder InnerProductSpace
 
-public section
-
 namespace BoundedProjection
 
 universe u v w
@@ -22,6 +18,11 @@ universe u v w
 noncomputable section
 
 attribute [local instance] CStarAlgebra.spectralOrder CStarAlgebra.spectralOrderedRing
+
+/-- On operators on `ℓ²(G)` the spectral order is used, not the Loewner order from Mathlib. -/
+local instance (priority := high) (G : Type u) : PartialOrder (lp (fun _ : G => ℂ) 2 →L[ℂ]
+    lp (fun _ : G => ℂ) 2) :=
+  CStarAlgebra.spectralOrder _
 
 local notation "ℓ∞[" G "]" => lp (fun _ : G => ℂ) ∞
 local notation "𝓑[" G "]" => L2G G →L[ℂ] L2G G
@@ -172,19 +173,15 @@ theorem groupVectorState_leftReg_conj (g : G) (y : groupVNA G) :
 omit [Group G] in
 private theorem norm_mean_le_one (m : ℓ∞[G] →L[ℂ] ℂ) (hm : m 1 = 1)
     (hpos : ∀ f : ℓ∞[G], (∀ g, 0 ≤ f g) → 0 ≤ m f) : ‖m‖ ≤ 1 := by
-  let mPos : ℓ∞[G] →P[ℂ] ℂ :=
-    { m with
-      monotone' := by
-        intro a b hab
-        change m a ≤ m b
-        rw [← sub_nonneg, ← map_sub]
-        obtain ⟨f, hf⟩ := spectral_nonneg_exists_star_mul_self (sub_nonneg.mpr hab)
-        apply hpos
-        intro g
-        rw [hf]
-        exact star_mul_self_nonneg (f g) }
-  have h := PositiveContinuousLinearMap.ofReal_opNorm_eq_map_one mPos
-  change (‖m‖ : ℂ) = m 1 at h
+  have hmono : Monotone m := by
+    intro a b hab
+    rw [← sub_nonneg, ← map_sub]
+    obtain ⟨f, hf⟩ := spectral_nonneg_exists_star_mul_self (sub_nonneg.mpr hab)
+    apply hpos
+    intro g
+    rw [hf]
+    exact star_mul_self_nonneg (f g)
+  have h := ContinuousLinearMap.monotone_iff_opNorm_eq_map_one.mp hmono
   rw [hm] at h
   exact (Complex.ofReal_injective (h.trans Complex.ofReal_one.symm)).le
 

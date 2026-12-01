@@ -1,9 +1,11 @@
-module
-
-public import BoundedProjection.Section3.Prop32
-public import BoundedProjection.Section2.Corner
-public import BoundedProjection.Basic.Cluster
-public import BoundedProjection.Section4.Assembly
+import BoundedProjection.Section3.Prop32
+import BoundedProjection.Section2.Corner
+import BoundedProjection.Basic.Cluster
+import BoundedProjection.Section4.Assembly
+import BoundedProjection.Literature.Decomposition
+import BoundedProjection.Literature.Traces
+import BoundedProjection.Literature.TypeI
+import BoundedProjection.Literature.CBProjection
 
 /-!
 # Finite algebras
@@ -14,8 +16,6 @@ predual, algebras with a faithful normal tracial state, and finite algebras in g
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

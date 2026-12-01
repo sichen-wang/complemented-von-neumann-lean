@@ -1,8 +1,6 @@
-module
-
-public import Mathlib.Analysis.VonNeumannAlgebra.Basic
-public import Mathlib.Analysis.Normed.Module.WeakDual
-public import Mathlib.Analysis.LocallyConvex.WeakDual
+import Mathlib.Analysis.VonNeumannAlgebra.Basic
+import Mathlib.Analysis.Normed.Module.WeakDual
+import Mathlib.Analysis.LocallyConvex.WeakDual
 
 /-!
 # Weak* topology of a W*-algebra
@@ -15,8 +13,6 @@ open scoped Topology
 open Filter Topology
 
 set_option linter.style.haveILetI false
-
-@[expose] public section
 
 namespace BoundedProjection
 

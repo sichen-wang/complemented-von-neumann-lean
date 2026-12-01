@@ -1,8 +1,7 @@
-module
-
-public import BoundedProjection.Section4.Finite
-public import BoundedProjection.Section4.ProperlyInfinite
-public import BoundedProjection.Section4.Assembly
+import BoundedProjection.Section4.Finite
+import BoundedProjection.Section4.ProperlyInfinite
+import BoundedProjection.Section4.Assembly
+import BoundedProjection.Literature.Decomposition
 
 /-!
 # Theorem 1.1
@@ -12,8 +11,6 @@ The decomposition into finite and properly infinite summands completes the proof
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

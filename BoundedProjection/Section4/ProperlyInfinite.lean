@@ -1,8 +1,8 @@
-module
-
-public import BoundedProjection.Basic.Cluster
-public import BoundedProjection.Basic.SelfNorming
-public import BoundedProjection.Section2.Corner
+import BoundedProjection.Basic.Cluster
+import BoundedProjection.Basic.SelfNorming
+import BoundedProjection.Section2.Corner
+import BoundedProjection.Literature.Decomposition
+import BoundedProjection.Literature.CBProjection
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.Data.Matrix.Block
 
@@ -15,8 +15,6 @@ signed permutation matrices and a cluster point give a completely bounded projec
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

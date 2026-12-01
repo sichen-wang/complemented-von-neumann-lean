@@ -1,7 +1,6 @@
-module
-
-public import BoundedProjection.Section1.InvariantMean
-public import BoundedProjection.Section4.Theorem11
+import BoundedProjection.Section1.InvariantMean
+import BoundedProjection.Section4.Theorem11
+import BoundedProjection.Literature.Concrete
 
 /-!
 # Corollary 1.3
@@ -11,8 +10,6 @@ public import BoundedProjection.Section4.Theorem11
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

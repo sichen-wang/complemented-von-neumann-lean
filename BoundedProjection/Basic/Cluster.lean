@@ -1,6 +1,5 @@
-module
-
-public import BoundedProjection.Basic.SelfNorming
+import BoundedProjection.Basic.SelfNorming
+import BoundedProjection.Literature.WStar
 
 /-!
 # Cluster points of bounded maps
@@ -13,8 +12,6 @@ open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
 
 set_option linter.style.haveILetI false
-
-@[expose] public section
 
 namespace BoundedProjection
 

@@ -1,8 +1,6 @@
-module
+import BoundedProjection.Basic.Defs
 
-public import BoundedProjection.Basic.Defs
-
-import BoundedProjection.Axioms
+import BoundedProjection.Literature.Decomposition
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 
 /-!
@@ -14,8 +12,6 @@ ball for the 2-norm.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

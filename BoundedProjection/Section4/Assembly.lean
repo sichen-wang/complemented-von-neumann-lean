@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection.Axioms
+import BoundedProjection.Basic.Group
 
 /-!
 # Assembly over central summands
@@ -10,8 +8,6 @@ Complementation is invariant under *-isomorphisms and passes to binary and â„“âˆ
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

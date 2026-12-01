@@ -1,11 +1,9 @@
-module
-
-public import BoundedProjection.Basic.WStar
-public import Mathlib.Analysis.CStarAlgebra.lpSpace
-public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
-public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
-public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import BoundedProjection.Basic.WStar
+import Mathlib.Analysis.CStarAlgebra.lpSpace
+import Mathlib.Analysis.CStarAlgebra.CStarMatrix
+import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 /-!
 # Definitions
@@ -17,8 +15,6 @@ W*-algebras and injectivity.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

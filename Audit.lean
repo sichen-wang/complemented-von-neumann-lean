@@ -1,6 +1,4 @@
-module
-
-public import BoundedProjection
+import BoundedProjection
 
 /-!
 # Audit

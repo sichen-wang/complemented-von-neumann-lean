@@ -1,11 +1,9 @@
-module
-
-public import BoundedProjection.Section1.Cor12
-public import BoundedProjection.Section1.Cor13
-public import BoundedProjection.Section2.Lemma22
-public import BoundedProjection.Section2.Example23
-public import BoundedProjection.Section3.Lemma31
-public import BoundedProjection.Section3.Prop32
+import BoundedProjection.Section1.Cor12
+import BoundedProjection.Section1.Cor13
+import BoundedProjection.Section2.Lemma22
+import BoundedProjection.Section2.Example23
+import BoundedProjection.Section3.Lemma31
+import BoundedProjection.Section3.Prop32
 
 /-!
 # Main results
@@ -16,8 +14,6 @@ axioms.
 
 open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
-
-@[expose] public section
 
 namespace BoundedProjection
 

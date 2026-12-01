@@ -1,7 +1,6 @@
-module
-
-public import BoundedProjection.Section2.Lemma22
-public import BoundedProjection.Section3.NormalPart
+import BoundedProjection.Section2.Lemma22
+import BoundedProjection.Section3.NormalPart
+import BoundedProjection.Literature.Liouville
 
 /-!
 # Lemma 3.1
@@ -14,8 +13,6 @@ open scoped Topology ENNReal NNReal BigOperators CStarAlgebra ComplexOrder
 open Filter
 
 set_option linter.style.haveILetI false
-
-@[expose] public section
 
 namespace BoundedProjection
 
